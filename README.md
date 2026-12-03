@@ -135,7 +135,8 @@ slot.html
 ```
 
 ## OUTPUT
-![alt text](<../Screenshot 2026-12-03 133009.png>)
+<img width="1920" height="1080" alt="Screenshot 2026-12-03 133009" src="https://github.com/user-attachments/assets/8c22b9f4-57a7-4583-88db-e3555c11e805" />
+
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
